@@ -1,18 +1,6 @@
 # System Designs
 
 A collection of system design documents I've developed while studying and practicing system design. Each design is written as a standalone Markdown document covering requirements, architecture, component deep-dives, data models, scaling strategies, failure scenarios, and trade-offs — paired with a system architecture diagram.
-
----
-
-## 📚 Designs
-
-| # | Design | Diagram | Highlights |
-|---|--------|---------|------------|
-| 1 | [URL Shortener](URL-Shortener-System-Design.md) | ![URL Shortener](Images/URL_Shortner_System_Design.png) | Short-code generation, Redis caching, redirect resolution, database scaling |
-| 2 | [API Rate Limiter](API-Rate-Limiter-System-Design.md) | ![API Rate Limiter](Images/API_Rate_Limiter.png) | Rate-limiting algorithms (Token Bucket, Sliding Window…), Redis key design, failure scenarios |
-| 3 | [Notification System](Notification-System-Design.md) | ![Notification System](Images/Notification_System_Design.png) | Multi-channel delivery, reliability mechanisms, end-to-end processing flows, observability |
-| 4 | [Bloom Filter](BloomFilter-System-Design.md) | ![Bloom Filter](Images/BloomFilter_systemDesign.png) | Probabilistic data structures, false-positive trade-offs, configuration tuning, use cases |
-
 ---
 
 ## 📖 What's Inside
